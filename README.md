@@ -73,10 +73,10 @@ Re-run `npm run build` inside `my-vue-app` after changing any Vue source, otherw
 The scanner reads its license key from `my-vue-app/.env`:
 
 ```
-VUE_APP_BARKODER_LICENSE_KEY=your_key_here
+VITE_BARKODER_LICENSE_KEY=your_key_here
 ```
 
-The file is git-ignored, and Vue CLI inlines the value at build time, so rebuild the Vue app after changing it. The SDK will scan without a valid license, but results are partially masked and marked as unlicensed.
+The file is git-ignored, and Vite inlines the value at build time, so rebuild the Vue app after changing it. The SDK will scan without a valid license, but results are partially masked and marked as unlicensed.
 
 Complete the Android/iOS project configuration and permissions using the [Cordova installation guide](https://barkoder.com/docs/v1/cordova/cordova-installation).
 
@@ -108,4 +108,4 @@ Need help with integration or testing?
 
 ## License
 
-See the `LICENSE` file in this repository for the terms applicable to the repository contents. Use of the barKoder SDK itself is subject to the applicable barKoder license agreement.
+This app's code is under the MIT license (see the `LICENSE` file). Use of the barKoder SDK itself is subject to the applicable barKoder license agreement.
