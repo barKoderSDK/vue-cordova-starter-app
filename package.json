@@ -2,7 +2,7 @@
   "name": "com.example.basiccordova",
   "displayName": "basicCordova",
   "version": "1.0.0",
-  "description": "A sample Apache Cordova application that responds to the deviceready event.",
+  "description": "A Cordova app with a Vue user interface, scanning barcodes with the barKoder Barcode Scanner SDK.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -10,8 +10,8 @@
   "keywords": [
     "ecosystem:cordova"
   ],
-  "author": "Apache Cordova Team",
-  "license": "Apache-2.0",
+  "author": "barKoder Ltd.",
+  "license": "MIT",
   "devDependencies": {
     "typescript": "^5.5.3"
   },
@@ -24,8 +24,7 @@
     }
   },
   "dependencies": {
-    "barkoder-cordova": "^1.7.2",
-    "cordova-android": "^13.0.0",
-    "ts-loader": "^9.5.1"
+    "barkoder-cordova": "^1.7.5",
+    "cordova-android": "^13.0.0"
   }
 }

@@ -11,7 +11,7 @@ let deviceReadyPromise = null;
 const resultSubscribers = new Set();
 const closeSubscribers = new Set();
 
-const getLicenseKey = () => (process.env.VUE_APP_BARKODER_LICENSE_KEY ?? '').trim();
+const getLicenseKey = () => (import.meta.env.VITE_BARKODER_LICENSE_KEY ?? '').trim();
 
 const sleep = (ms) => new Promise((resolve) => window.setTimeout(resolve, ms));
 
